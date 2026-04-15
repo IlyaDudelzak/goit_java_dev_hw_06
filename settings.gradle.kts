@@ -1,0 +1,1 @@
+rootProject.name = "goit_java_dev_hw_06"
